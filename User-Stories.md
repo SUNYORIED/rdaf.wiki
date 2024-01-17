@@ -6,13 +6,12 @@
 
 4. As a person responsible for developing an organizational strategy for Research Data Management, I want to be able to indicate which of the RDM outcomes we have achieved, which are in progress and which are not started and download that as a scorecard report.
 
-5. As a person with information on my campus' RDM activities, I want to be able to link campus outputs and resources to the appropriate activities and outcomes in the SUNY RDaF extension.
+5. As a deployer of the SUNY RDaF tool, I want to be able to specify a default location for the JSON-LD file to use to populate the display so that users don't have to have a data file to use it.
 
-6. As a deployer of the SUNY RDaF tool, I want to be able to specify a default location for the JSON-LD file to use to populate the display so that users don't have to have a data file to use it.
+6. As a user of the SUNY RDaF tool, I want to be able to access the RDaF descriptions for the RDaF entities from within the display so that I can understand what they refer to.
 
-7. As a user of the SUNY RDaF tool, I want to be able to upload my own JSON-LD file to populate the display so that if I have my own data file I can use it.
+7. As a user of the SUNY RDaF tool, I only want to see the Activities for Outcomes once I have indicated the Outcome is Not Started or In Progress so that I can focus my attention on what might be actionable.
 
-8. As a user of the SUNY RDaF tool, I want to be able to access the RDaF descriptions for the RDaF entities from within the display so that I can understand what they refer to.
+8. As a person with information on my campus' RDM activities, I want to be able to link campus outputs and resources to the appropriate activities and outcomes in the SUNY RDaF extension.
 
-9. As a user of the SUNY RDaF tool, I only want to see the Activities for Outcomes once I have indicated the Outcome is Not Started or In Progress so that I can focus my attention on what might be actionable.
-
+9. As a user of the SUNY RDaF tool, I want to be able to upload my own JSON-LD file to populate the display so that if I have my own data file I can use it.
