@@ -8,3 +8,6 @@
 
 5. As a person with information on my campus' RDM activities, I want to be able to link campus outputs and resources to the appropriate activities and outcomes in the SUNY RDaF extension.
 
+6. As a deployer of the SUNY RDaF tool, I want to be able to specify a default location for the JSON-LD file to use to populate the display.
+
+7. As a user of the SUNY RDaF tool, I want to be able to upload my own JSON-LD file to populate the display.
