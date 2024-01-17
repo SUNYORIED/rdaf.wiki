@@ -4,7 +4,7 @@
 
 3. As a person responsible for developing an organizational strategy for Research Data Management, I want to be able to indicate which of the RDM outcomes we have achieved, which are in progress and which are not started so that I can identify where I should be putting effort.
 
-4. As a person responsible for developing an organizational strategy for Research Data Management, I want to be able to indicate which of the RDM outcomes we have achieved, which are in progress and which are not started and download that as a scorecard report.
+4. As a person responsible for developing an organizational strategy for Research Data Management, I want to be able to indicate which of the RDM outcomes we have achieved, which are in progress and which are not started so that I can use the tool to produce a scorecard.
 
 5. As a deployer of the SUNY RDaF tool, I want to be able to specify a default location for the JSON-LD file to use to populate the display so that users don't have to have a data file to use it.
 
@@ -15,3 +15,5 @@
 8. As a person with information on my campus' RDM activities, I want to be able to link campus outputs and resources to the appropriate activities and outcomes in the SUNY RDaF extension.
 
 9. As a user of the SUNY RDaF tool, I want to be able to upload my own JSON-LD file to populate the display so that if I have my own data file I can use it.
+
+10. As a user of the SUNY RDaF tool, I want to be able to download a scorecard representing my selections on the status of the Outcomes so that I have a record of my selections in the tool.
