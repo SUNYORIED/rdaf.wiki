@@ -13,7 +13,7 @@
    7. Click **Create fork**.
   
 <br/><br/>
-- Publishing your own webpage from a branch :<br>
+- Publishing your own webpage from a branch :<br><br>
    1. Make sure the branch you want to use as your publishing source already exists in your repository.<br>
    2. On GitHub, navigate to your site's repository. <br>
    3. Under your repository name, click **Settings**. If you cannot see the "Settings" tab, select the  dropdown menu, then click Settings.<br>
@@ -26,6 +26,29 @@
       ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/215887b4-47aa-4b35-80c2-c283cbbb0bdc)<br>
    8. Click **Save**.
 
+<br><br>
+ - Edit the Json-ld graph and committing the changes to your repository.<br><br>
+   1. To create Json-ld data please refer to [JSON-LD Guide](https://json-ld.org/).<br>
+   2. In your repository, browse to the file you want to edit. Path: (rdaf/data/jsonld/<filename.jsonld>).<br>
+ ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/6e3f1ef5-f825-4cbc-ab09-301f7014a7d3)<br>
+   3. In the upper right corner of the file view, click  to open the file editor.<br>
+      ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/07253b3a-cf1f-42b1-9fe4-748a73771346)<br>
+      Note: Instead of editing and committing the file using the default file editor, you can optionally choose to use the [github.dev code editor](https://docs.github.com/en/codespaces/the-githubdev-web-based-editor) by selecting the  dropdown menu and clicking github.dev. You can also clone 
+      the repository and edit the file locally via GitHub Desktop by clicking GitHub Desktop.<br>
+      ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/2c0c2b7c-99b9-41a6-b3bf-dad6af899e61)<br>
+   4. In the text box, make any changes you need to the file.<br>
+   5. Above the new content, click **Preview.**<br>
+     ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/c7f995a0-d538-41f5-bf7a-fea3924aca08)
+   6. Click **Commit changes...**
+   7. In the "Commit message" field, type a short, meaningful commit message that describes the change you made to the file. You can attribute the commit to more than one author in the commit message. For more information, see "[Creating a commit with multiple authors](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)."<br>
+   8. If you have more than one email address associated with your account on GitHub.com, click the email address drop-down menu and select the email 
+      address to use as the Git author email address. Only verified email addresses appear in this drop-down menu. If you enabled email address privacy, 
+      then a no-reply will be the default commit author email address. For more information about the exact form the no-reply email address can take, see "[Setting your commit email address](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address)."<br>
+     ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/b3ecee5d-d2b8-4ebe-bb71-4652c4559f6b)<br>
+   9. Below the commit message fields, decide whether to add your commit to the current branch or to a new branch. If your current branch is the default 
+      branch, you should choose to create a new branch for your commit and then create a pull request. For more information, see "[Creating a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)."<br>
+      ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/851625cd-a9f9-4466-b208-065bc0c28e4a)<br>
+   10. Click **Commit changes** or **Propose changes**.
 
 
 
