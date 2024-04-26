@@ -1,4 +1,7 @@
-- Fork the Repository :<br/>
+> [!TIP]
+> Getting Started Guide.
+
+-> Fork the Repository :<br/>
    1. On GitHub.com, navigate to the GitHub repository.<br/>
    2. In the top-right corner of the page, click **Fork**.<br/>
 
@@ -13,7 +16,7 @@
    7. Click **Create fork**.
   
 <br/><br/>
-- Publishing your own webpage from a branch :<br><br>
+-> Publishing your own webpage from a branch :<br><br>
    1. Make sure the branch you want to use as your publishing source already exists in your repository.<br>
    2. On GitHub, navigate to your site's repository. <br>
    3. Under your repository name, click **Settings**. If you cannot see the "Settings" tab, select the  dropdown menu, then click Settings.<br>
@@ -27,7 +30,7 @@
    8. Click **Save**.
 
 <br><br>
- - Edit the Json-ld graph and committing the changes to your repository.<br><br>
+-> Edit the Json-ld graph and committing the changes to your repository.<br><br>
    1. To create Json-ld data please refer to [JSON-LD Guide](https://json-ld.org/).<br>
    2. In your repository, browse to the file you want to edit. Path: (rdaf/data/jsonld/<filename.jsonld>).<br>
  ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/6e3f1ef5-f825-4cbc-ab09-301f7014a7d3)<br>
