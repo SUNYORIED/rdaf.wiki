@@ -13,4 +13,22 @@
    7. Click **Create fork**.
   
 <br/><br/>
-- 
+- Publishing your own webpage from a branch :<br>
+   1. Make sure the branch you want to use as your publishing source already exists in your repository.<br>
+   2. On GitHub, navigate to your site's repository. <br>
+   3. Under your repository name, click **Settings**. If you cannot see the "Settings" tab, select the  dropdown menu, then click Settings.<br>
+      ![repo-actions-settings](https://github.com/SUNYORIED/rdaf/assets/127824222/b93e9b0c-b1e7-4f6c-8c5a-55faf870fe0d)<br>
+   4. In the "Code and automation" section of the sidebar, click **Pages.**<br>
+   5. Under "Build and deployment", under "Source", select **Deploy from a branch.**<br>
+   6. Under "Build and deployment", use the branch dropdown menu and select a publishing source.<br>
+      ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/c6ad15a9-a59c-4906-95ee-e07b0d017035)<br>
+   7. Optionally, use the folder dropdown menu to select a folder for your publishing source.<br>
+      ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/215887b4-47aa-4b35-80c2-c283cbbb0bdc)<br>
+   8. Click **Save**.
+
+
+
+
+
+
+
