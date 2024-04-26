@@ -1,7 +1,7 @@
 > [!TIP]
 > Getting Started Guide.
 
-*  ### **<u>Fork the Repository** :</u><br/>
+* ### **<u>Fork the Repository** :</u><br/>
 1.  On GitHub.com, navigate to the GitHub repository.<br/>
 2. In the top-right corner of the page, click **Fork**.<br/>
    ![fork-button (1)](https://github.com/SUNYORIED/rdaf/assets/127824222/bcf0c139-e379-41f0-a7b3-3f7268fd82e7)<br />
