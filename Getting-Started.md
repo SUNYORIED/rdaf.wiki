@@ -15,7 +15,7 @@
 > [!TIP]
 > If you're interested in deploying your own version of this tool, the instructions below provide a quick guide on how to do so via built-in GitHub functionality for hosting the tool, as well as some guidance on how to edit the underlying JSON-LD file that contains the mappings between the RDaF and the extensions.  
 
-## Deploying a Fork of the RDaF Explorer 
+## Deploying a Fork of the RDaF Explorer Repository
 
 * ### **<u>Fork the Repository** :</u><br/>
 1.  On GitHub.com, navigate to the GitHub repository.<br/>
@@ -43,7 +43,9 @@
    ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/215887b4-47aa-4b35-80c2-c283cbbb0bdc)<br>
 8. Click **Save**.
 
-* ### **<u>Edit the JSON-LD graph and committing the changes to your repository.</u><br><br>**
+## Modifying the RDaF Mappings File
+
+* ### **<u>Edit the JSON-LD graph and commit the changes to your repository.</u><br><br>**
 
 The instructions below provide guidance on how to use GitHub to edit the graph.jsonld file that drives the RDaF explorer tool.  
 
