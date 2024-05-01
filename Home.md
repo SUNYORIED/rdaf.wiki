@@ -2,5 +2,7 @@ The SUNY RDaF Explorer prototype is designed to provide a decision-tree based ap
 
 See the [Getting Started Guide](https://github.com/SUNYORIED/rdaf/wiki/Getting-Started) for information on how to use the tool and edit the underlying data.
 
-See the [Prototype Data Model wiki page](https://github.com/SUNYORIED/rdaf/wiki/Prototype-Data-Model) for more information on the data model. 
+See the [Prototype Data Model wiki page](https://github.com/SUNYORIED/rdaf/wiki/Prototype-Data-Model) for more information on the data model.
+
+See the [User Stories wiki page](https://github.com/SUNYORIED/rdaf/wiki/User-Stories) for more information on the motivation for this work. 
 
