@@ -57,7 +57,7 @@ The [graph.jsonld](https://github.com/SUNYORIED/rdaf/blob/main/data/json-ld/grap
 
 See also the [Prototype Data Model](https://github.com/SUNYORIED/rdaf/wiki/Prototype-Data-Model) for further details on the schema used. 
 
-* ### **<u>Edit the JSON-LD graph and commit the changes to your repository.**
+* ### **<u>Edit the JSON-LD graph and commit the changes to your own repository.**
 
 1. In your own fork of the repository, browse to the **graph.jsonld** file. Path: (rdaf/data/jsonld/graph.jsonld).
  ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/6e3f1ef5-f825-4cbc-ab09-301f7014a7d3)<br>
@@ -75,12 +75,14 @@ See also the [Prototype Data Model](https://github.com/SUNYORIED/rdaf/wiki/Proto
    address to use as the Git author email address. Only verified email addresses appear in this drop-down menu. If you enabled email address privacy, 
    then a no-reply will be the default commit author email address. For more information about the exact form the no-reply email address can take, see "[Setting your commit email address](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address)."
   ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/b3ecee5d-d2b8-4ebe-bb71-4652c4559f6b)
-9. Below the commit message fields, decide whether to add your commit to the current branch or to a new branch. The simplest approach is to commit directly to your current branch.  However, GitHub best practices for collaborating on code suggest using a separate branch.  A full explanation of this is out of the scope for this guide but for more information, see "[Creating a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)."<br>
-   ![image](https://github.com/SUNYORIED/rdaf/assets/127824222/851625cd-a9f9-4466-b208-065bc0c28e4a)<br>
-10. Click **Commit changes** or **Propose changes**.
+9. Below the commit message fields, decide whether to add your commit to the current branch or to a new branch. The simplest approach is to commit directly to your current branch.  (Note GitHub best practices for collaborating on code suggest using a separate branch. A full explanation of this is out of the scope for this guide but for more information, see "[Creating a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).") 
+10. Click **Commit changes** 
 
+> [!TIP]
+> If the tool does not load at the GitHub pages site after you have committed a chance to the graph.jsonld file, there is likely a problem with the file.  
+> Use a validator (e.g. such as at the https://json-ld.org/playground/) to investigate the errors.
 
-
-
+### **<u>Submit your changes to the SUNY ORIED Repository.**
+If you want to submit changes you have made in your own repository back to the source SUNYORIED rdaf repository for consideration for inclusion, you should issue a [Pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 
 
